@@ -1,0 +1,16 @@
+[project]
+name = "energypulse-ai"
+version = "0.1.0"
+description = "AI-powered energy consumption anomaly detection platform"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi>=0.165.0",
+    "joblib>=1.6.0",
+    "numpy>=2.5.5",
+    "pandas>=3.1.1",
+    "pydantic>=2.14.4",
+    "scikit-learn>=1.9.1",
+    "sqlalchemy>=2.1.9",
+    "uvicorn[standard]>=0.55.0",
+]

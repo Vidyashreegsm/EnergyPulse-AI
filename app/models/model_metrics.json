@@ -1,0 +1,27 @@
+{
+    "accuracy": 0.991,
+    "precision": 0.9565,
+    "recall": 0.7333,
+    "f1_score": 0.8302,
+    "confusion_matrix": [
+        [
+            969,
+            1
+        ],
+        [
+            8,
+            22
+        ]
+    ],
+    "training_records": 4000,
+    "testing_records": 1000,
+    "features": [
+        "hour",
+        "day_of_week",
+        "temperature",
+        "voltage",
+        "current",
+        "occupancy",
+        "power_consumption"
+    ]
+}
